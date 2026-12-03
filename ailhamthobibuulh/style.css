@@ -1,4 +1,4 @@
-/* ===== WARNA & FONT: ubah di sini ===== */
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 :root{
   --bg:#080b14; --surface:#101626; --line:#1e2740;
   --text:#e6e9f2; --muted:#8d96b0; --accent:#4cc9f0; --accent-dark:#06202b;
@@ -86,3 +86,9 @@ footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;pad
 .hero .sub{margin:0 auto}
 .hero .btns,.hero .socials{justify-content:center}
 .avatar{order:-1;width:100%;max-width:320px;margin:0 auto}
+ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{font-weight:800;letter-spacing:-.03em;line-height:1.05}
+h2{font-weight:700;letter-spacing:-.02em}
+.eyebrow{font-weight:700;letter-spacing:.18em}
+.sub{font-size:1.05rem;line-height:1.9}
+.accent{color:var(--accent)}
